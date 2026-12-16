@@ -34,6 +34,7 @@ This fork and any precompiled binaries distributed here contain **Licensed Techn
 
 - By downloading, installing, or using **Kanoel Edition**, you agree to be bound by the terms of the Unreal&reg; Engine End User License Agreement.
 - **Exported Projects & Content (EULA Section 7)**: Any game, application, code, or content you build, package, or export using Kanoel Edition that contains Unreal Engine Licensed Technology is a separate Product governed by the Unreal&reg; Engine End User License Agreement, including its royalty, reporting, and seat subscription terms where applicable.
+- **Disclaimer of Warranties & Liability (EULA Section 4)**: Kanoel Edition and any embedded Unreal&reg; Engine Licensed Technology are provided **"AS IS"** without warranty of any kind. Kanoel7 and Epic Games, Inc. explicitly disclaim all representations, warranties, conditions, and liabilities related to the Licensed Technology to the fullest extent permitted by law.
 - **Third-Party Software**: All third-party software notices and licenses bundled with Unreal Engine remain preserved under `Engine/Source/ThirdParty/Licenses` and `Engine/Extras/ThirdPartyNotUE` inside each distribution.
 
 ---
