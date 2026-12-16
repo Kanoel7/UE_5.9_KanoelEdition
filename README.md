@@ -7,17 +7,33 @@
 
 ---
 
-## Download & Quick Start (No Compilation Required)
+## How to Install & Get Automatic Updates (For Developers / Users)
 
-Precompiled Windows builds (`Installed Build`) are distributed so you can start using **Kanoel Edition** immediately without cloning source code or compiling the engine.
+You do **not** need Git, Visual Studio, or to compile Unreal Engine from source. **Kanoel Edition** is distributed via **itch.io**, which works like a lightweight launcher and delivers **automatic binary delta updates** (~20–50 MB per update instead of re-downloading the whole engine).
 
-1. Open the **[Releases](https://github.com/Kanoel7/UE_5.9_KanoelEdition/releases)** page and download the latest release archive.
-2. Extract the archive to a short path on an SSD (for example, `E:\UnrealEngine\UE_5.9_KanoelEdition`).
-3. Launch the editor via `Engine\Binaries\Win64\UnrealEditor.exe`.
-4. *(Optional)* To associate `.uproject` files with this fork, run `Engine\Binaries\Win64\UnrealVersionSelector-Win64-Shipping.exe /register`.
+### Step-by-Step Setup (3 Minutes)
+1. **Install the free itch app**: download and install from **[https://itch.io/app](https://itch.io/app)** (and sign in / create a free itch.io account).
+2. **Install Kanoel Edition**:
+   - Open **[https://kanoel7.itch.io/ue59-kanoel-edition](https://kanoel7.itch.io/ue59-kanoel-edition)** (or search for `Kanoel Edition` inside the itch app).
+   - Click **Install** and choose a short folder path on an SSD (e.g., `E:\UnrealEngine\UE_5.9_KanoelEdition`).
+3. **Launch the Editor**:
+   - Click **Launch** in the itch app, or run `Engine\Binaries\Win64\UnrealEditor.exe` directly.
+4. *(Optional)* **Link `.uproject` files**:
+   - To open your Unreal projects directly with Kanoel Edition via right-click → *Switch Unreal Engine version...*, run once:
+     ```powershell
+     Engine\Binaries\Win64\UnrealVersionSelector-Win64-Shipping.exe /register
+     ```
 
-### Fast Updates
-When a new update is released, you do **not** need to re-download the entire engine if a delta/patch archive is provided: simply download the latest patch archive from **[Releases](https://github.com/Kanoel7/UE_5.9_KanoelEdition/releases)** and extract it over your existing `UE_5.9_KanoelEdition` folder.
+### How Updates Work Automatically
+- Whenever a new version of **Kanoel Edition** is released, the **itch app** detects it automatically and downloads **only the changed bytes** (delta patch, usually 20–50 MB).
+- You never need to manually download archives from GitHub or reinstall the engine.
+
+---
+
+## How GitHub & itch.io Work Together
+- **[itch.io](https://kanoel7.itch.io/ue59-kanoel-edition)** — hosts the precompiled Windows (`Win64`) engine builds and delivers fast automatic delta updates via the itch app.
+- **[GitHub Releases](https://github.com/Kanoel7/UE_5.9_KanoelEdition/releases)** — official version history, release notes, and links to each update.
+- **[GitHub Issues](https://github.com/Kanoel7/UE_5.9_KanoelEdition/issues)** — bug reports, crash logs, and feature requests.
 
 ---
 
@@ -43,8 +59,3 @@ This fork and any precompiled binaries distributed here contain **Licensed Techn
 
 - Kanoel Edition uses Unreal&reg; Engine. Unreal&reg; is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.
 - Unreal&reg; Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
-
----
-
-## Feedback & Bug Reports
-Found a bug or have a suggestion? Please open an issue in the **[Issues](https://github.com/Kanoel7/UE_5.9_KanoelEdition/issues)** tab.
