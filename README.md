@@ -14,7 +14,7 @@ You do **not** need Git, Visual Studio, or to compile Unreal Engine from source.
 ### Step-by-Step Setup (3 Minutes)
 1. **Install the free itch app**: download and install from **[https://itch.io/app](https://itch.io/app)** (and sign in / create a free itch.io account).
 2. **Install Kanoel Edition**:
-   - Open **[https://kanoel7.itch.io/ue59-kanoel-edition](https://kanoel7.itch.io/ue59-kanoel-edition)** (or search for `Kanoel Edition` inside the itch app).
+   - Open **[https://kanoel77.itch.io/ue59-kanoel-edition](https://kanoel77.itch.io/ue59-kanoel-edition)** (or search for `Kanoel Edition` inside the itch app).
    - Click **Install** and choose a short folder path on an SSD (e.g., `E:\UnrealEngine\UE_5.9_KanoelEdition`).
 3. **Launch the Editor**:
    - Click **Launch** in the itch app, or run `Engine\Binaries\Win64\UnrealEditor.exe` directly.
@@ -31,7 +31,7 @@ You do **not** need Git, Visual Studio, or to compile Unreal Engine from source.
 ---
 
 ## How GitHub & itch.io Work Together
-- **[itch.io](https://kanoel7.itch.io/ue59-kanoel-edition)** — hosts the precompiled Windows (`Win64`) engine builds and delivers fast automatic delta updates via the itch app.
+- **[itch.io](https://kanoel77.itch.io/ue59-kanoel-edition)** — hosts the precompiled Windows (`Win64`) engine builds and delivers fast automatic delta updates via the itch app.
 - **[GitHub Releases](https://github.com/Kanoel7/UE_5.9_KanoelEdition/releases)** — official version history, release notes, and links to each update.
 - **[GitHub Issues](https://github.com/Kanoel7/UE_5.9_KanoelEdition/issues)** — bug reports, crash logs, and feature requests.
 

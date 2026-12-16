@@ -12,7 +12,7 @@ This file guides AI coding agents working in `Kanoel7/UE_5.9_KanoelEdition` (`E:
 
 ## How Releases & Distribution Work
 1. **Precompiled Engine Binaries & Auto-Updates** live on **itch.io**:
-   - Channel: `kanoel7/ue59-kanoel-edition:windows` (`https://kanoel7.itch.io/ue59-kanoel-edition`)
+   - Channel: `kanoel77/ue59-kanoel-edition:windows` (`https://kanoel77.itch.io/ue59-kanoel-edition`)
    - Uploaded via `butler push` (automatic binary delta patches so end users only download ~20–50 MB per update through the itch app).
 2. **GitHub Releases in THIS repo** (`Kanoel7/UE_5.9_KanoelEdition`):
    - Created automatically by `E:\Apps\UnrealEngine\UE_5.9_KanoelEdition\PublishRelease.bat <version> "<summary>"`.
